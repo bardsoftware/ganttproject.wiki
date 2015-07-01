@@ -1,0 +1,1 @@
+[[How to install GanttProject from ZIP archive|Installing-from-ZIP]]
