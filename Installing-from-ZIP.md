@@ -6,6 +6,7 @@ Normally you install GanttProject using platform-specific packages, such as exec
 
 ## Why ##
 There are a few cases when you may want to install GanttProject from ZIP archive:
+  * anti-virus software reports viruses in the native installer
   * there is no installer or other native package for your operating system (e.g. you are on OpenSolaris)
   * launcher from the native installer doesn't work (e.g. nothing happens when you click GanttProject icon in your Programs menu on Windows)
   * you want to do some other debugging stuff, e.g. see messages printed to the console
