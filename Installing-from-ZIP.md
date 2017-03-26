@@ -1,6 +1,6 @@
 # Installing GanttProject from platform-independent ZIP archive #
 
-**TL;DR:** `unzip ganttproject-2.8.1-r2024.zip && cd ganttproject-2.8.1 && ./ganttproject`
+**TL;DR:** `unzip ganttproject-2.8.4-r2134.zip && cd ganttproject-2.8.4 && ./ganttproject`
 
 Normally you install GanttProject using platform-specific packages, such as executable installer on Windows or deb package on Linux. However, sometimes you may want to use platform-independent ZIP archive.
 
