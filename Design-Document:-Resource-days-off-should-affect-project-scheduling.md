@@ -14,9 +14,16 @@ This feature requires new `(Project)Health` (alternative names: `Audit`and `Assi
 
 ## Technical details
 Automatic fixes
-* Assign different resource 
+* Assign other resource 
+
+Replaces resource with another one chosen by user
 * Remove day off for resource
+
+Removes the day off affecting task from days off configured for resource
 * Extend task duration
+
+Task's end date is shifted so its duration 
+
 * Split task
 * Leave as is
 
