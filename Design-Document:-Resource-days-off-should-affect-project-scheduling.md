@@ -14,18 +14,22 @@ This feature requires new `(Project)Health` (alternative names: `Audit`and `Assi
 
 ## Technical details
 Automatic fixes
-* Assign other resource 
+1. Assign other resource 
 
 Replaces resource with another one chosen by user
-* Remove day off for resource
+2. Remove day off for resource
 
 Removes the day off affecting task from days off configured for resource
-* Extend task duration
+3. Extend task duration
 
-Task's end date is shifted so its duration 
+Task's end date is shifted by the number of days resource is not available due to days off. Weekends and holiday calendar should respected too.
 
-* Split task
-* Leave as is
+4. Split task
+
+Task is split into 2 parts: one before days off and second after days off with corresponding constaraints set for them.
+5. Leave as is
+
+Nothing is changed
 
 As soon as user chooses the the to go from above options corresponding dayoff-task relation is marked as resolved. Resolved dayoff-task relations are not shown in `Health` panel anymore. The state of all the relations should be a part of project model to be persisted in project file. Resolved days off go back to unresolved in case of:
 * ? 
