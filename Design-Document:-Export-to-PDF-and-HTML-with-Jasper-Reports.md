@@ -15,7 +15,7 @@ Current PDF engine is based on iText and provides additional UI for choosing the
 The stack of abstractions looks roughly as follows:
 
 * `ExporterToPDF` is an implementation of `Exporter` extension point which plugs into the Export Wizard. It contains export engine(s). Most likely JasperReports-based export should be implemented as engine contained in this class.
-* `ITextEngine` actually is not dealing with iText library. It provides additional UI and controls the process of scanning available TrueType fonts. Its code might be useful and it may  make sense to extract common superclass for iText and JasperReports engines. `ITextEngine` gets the theme selected by the user through `setSelectedStylesheet` method.
+* `ITextEngine` actually is not dealing with iText library. It provides additional UI and controls the process of scanning available TrueType fonts. Its code might be useful and it may  make sense to extract common superclass for iText and JasperReports engines. `ITextEngine` receives the theme selected by the user through `setSelectedStylesheet` method.
 * `ThemeImpl` which is the implementation of `Stylesheet` interface is actually driving the process of export to PDF. Its code is most likely not relevant to JasperReports, although some utility functions might be useful.
 
 ## Translation of the project model into report data
@@ -24,8 +24,16 @@ PDF and HTML exports use essentially different ways of translating project model
 
 We want to provide ability to write custom reports, so the approach which is used by current PDF export is not an option as users will not write Java code. Consequently, we need to provide some data source to JasperReports engine and let users extract data from the data source using whatever is available in JasperReports. 
 
-We migrate the internal data structures to Google Protocol Buffers, and it is possible to feed both JSON and XML to JasperReports by serializing an instance of `biz.ganttproject.impex.ExportProtos.Project` class. The example canbe found in `AbstractEngine.setContext` method. 
+We migrate the internal data structures to Google Protocol Buffers, and it is possible to feed both JSON and XML to JasperReports by serializing an instance of `biz.ganttproject.impex.ExportProtos.Project` class. Serialization of `IGanttProject` instance to JSON looks as follows:
 
+```
+import net.sourceforge.ganttproject.io.ExportSerializer;
+import net.sourceforge.ganttproject.io.ModelSerializerKt;
+...
+ModelSerializerKt.asJson(new ExportSerializer(project).write());
+```
+
+For demo purposes it is built into `AbstractEngine.setContext` method which is called when user chooses export to PDF in the wizard and clicks "Next".
 ## Source code location
 
 This feature should eventually be merged into `master` and published in one of the future versions. The base integration branch for pull requests is `prj3_master`. Please fork from this base branch and create pull request into this base branch. 
