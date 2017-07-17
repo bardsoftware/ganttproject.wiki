@@ -1,6 +1,6 @@
 # Installing GanttProject from platform-independent ZIP archive #
 
-**TL;DR:** `unzip ganttproject-2.8.4-r2134.zip && cd ganttproject-2.8.4 && ./ganttproject`
+**TL;DR:** `unzip ganttproject-2.8.5-r2179.zip && cd ganttproject-2.8.5 && ./ganttproject`
 
 Normally you install GanttProject using platform-specific packages, such as executable installer on Windows or deb package on Linux. However, sometimes you may want to use platform-independent ZIP archive.
 
@@ -14,7 +14,7 @@ There are a few cases when you may want to install GanttProject from ZIP archive
   * you want to modify GanttProject startup parameters, e.g. use some other JRE or give more memory to the Java VM
 
 ## How ##
-In the most simple case installing is very easy: unzip `ganttproject-2.8.1-r2024.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on MacOSX and `ganttproject.sh` on Linux/UNIX systems. If your environment meets prerequisites, it is very likely that you will see GanttProject starting and running.
+In the most simple case installing is very easy: unzip `ganttproject-2.8.5-r2179.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on MacOSX and `ganttproject.sh` on Linux/UNIX systems. If your environment meets prerequisites, it is very likely that you will see GanttProject starting and running.
 
 ## What if it doesn't work ##
 ### Prerequisites ###
