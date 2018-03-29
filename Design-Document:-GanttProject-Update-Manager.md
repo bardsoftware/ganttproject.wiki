@@ -8,7 +8,10 @@ When GanttProject detects availability of new updates it should show a dialog wi
 
 ## Techical Details
 
-This feature includes detection and downloading of available updates when GanttProject is running and applying updates on boot time
+This feature includes detection and downloading of available updates when GanttProject is running and applying updates on boot time. It will touch code from the following repositories:
+
+* https://github.com/bardsoftware/ganttproject
+* https://github.com/bardsoftware/eclipsito
 
 ### Update Detection
 
