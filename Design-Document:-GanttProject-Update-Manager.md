@@ -6,7 +6,7 @@ This document describes the architecture of a component responsible for updating
 
 When GanttProject detects availability of new updates it should show a dialog with the update details and ask for confirmation to download the update. When download completes, GanttProject should ask user to restart application
 
-## Techical Details
+## Technical Details
 
 This feature includes detection and downloading of available updates when GanttProject is running and applying updates on boot time. It will touch code from the following repositories:
 
