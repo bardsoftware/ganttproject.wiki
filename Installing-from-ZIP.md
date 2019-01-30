@@ -1,6 +1,6 @@
 # Installing GanttProject from platform-independent ZIP archive #
 
-**TL;DR:** `unzip ganttproject-2.8.5-r2179.zip && cd ganttproject-2.8.5 && ./ganttproject`
+**TL;DR:** `unzip ganttproject-2.8.10-r2363.zip && cd ganttproject-2.8.10 && ./ganttproject`
 
 Normally you install GanttProject using platform-specific packages, such as executable installer on Windows or deb package on Linux. However, sometimes you may want to use platform-independent ZIP archive.
 
@@ -14,11 +14,11 @@ There are a few cases when you may want to install GanttProject from ZIP archive
   * you want to modify GanttProject startup parameters, e.g. use some other JRE or give more memory to the Java VM
 
 ## How ##
-In the most simple case installing is very easy: unzip `ganttproject-2.8.5-r2179.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on MacOSX and `ganttproject.sh` on Linux/UNIX systems. If your environment meets prerequisites, it is very likely that you will see GanttProject starting and running.
+In the most simple case installing is very easy: unzip `ganttproject-2.8.10-r2363.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on MacOSX and `ganttproject.sh` on Linux/UNIX systems. If your environment meets prerequisites, it is very likely that you will see GanttProject starting and running.
 
 ## What if it doesn't work ##
 ### Prerequisites ###
-**Hard prerequisite**: you need to have Java Runtime (aka JRE). We recommend using the latest JRE from Oracle or OpenJDK. GanttProject may or may not run on Java from other vendors.
+**Hard prerequisite**: you need to have Java Runtime (aka JRE). We recommend using JRE 8 from Oracle or OpenJDK, although more recent versions, such a Java 10, shall also work fine. GanttProject may or may not run on Java from other vendors.
 
 **Soft prerequisite**: it is nice if you can run `java` executable from console. On Windows console application is called _Command line prompt_, on MacOSX it is called _Terminal_. Linux guys hopefully know how to open console (okay, it is called _Terminal_ on GNOME desktops or _Konsole_ in KDE). Open console, type `java -version` and hit enter. If you see something like
 
