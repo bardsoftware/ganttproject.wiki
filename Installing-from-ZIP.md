@@ -1,11 +1,11 @@
 # Installing GanttProject from platform-independent ZIP archive #
 
-**TL;DR:** `unzip ganttproject-3.2.3220.zip && cd ganttproject-3.2.3220 && ./ganttproject`
+**TL;DR:** `unzip ganttproject-3.3.3300.zip && cd ganttproject-3.3.3300 && ./ganttproject`
 
-Normally you install GanttProject using platform-specific packages, such as executable installer on Windows or deb package on Linux. However, sometimes you may want to use platform-independent ZIP archive.
+Normally you install GanttProject using platform-specific packages, such as an executable installer on Windows or deb package on Linux. However, sometimes you may want to use a platform-independent ZIP archive.
 
 ## Why ##
-There are a few cases when you may want to install GanttProject from ZIP archive:
+There are a few cases when you may want to install GanttProject from the ZIP archive:
   * anti-virus software reports viruses in the native installer
   * there is no installer or other native package for your operating system (e.g. you are on OpenSolaris)
   * launcher from the native installer doesn't work (e.g. nothing happens when you click GanttProject icon in your Programs menu on Windows)
@@ -14,22 +14,22 @@ There are a few cases when you may want to install GanttProject from ZIP archive
   * you want to modify GanttProject startup parameters, e.g. use some other JRE or give more memory to the Java VM
 
 ## How ##
-In the most simple case installing is very easy: unzip `ganttproject-3.2.3220.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on MacOSX and `ganttproject.sh` on Linux/UNIX systems. If your environment meets the prerequisites, it is very likely that you will see GanttProject starting and running.
+In the most simple case installing is very easy: unzip `ganttproject-3.3.3300.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on macOS and `ganttproject.sh` on Linux/UNIX systems. If your environment meets the prerequisites, it is very likely that you will see GanttProject starting and running.
 
 ## What if it doesn't work ##
 ### Prerequisites ###
-**Hard prerequisite**: you need to have Java Runtime (aka JRE). We recommend using BellSoft Liberica Full JRE 11, or Azul Zulu JRE FX 11 although more recent versions, such a Java 17, shall also work fine. Most probably, GanttProject will not work with Java Runtimes from other vendors, because it needs platform-dependent JavaFX libraries.
+**Hard prerequisite**: you need to have Java Runtime (aka JRE). We recommend using BellSoft Liberica Full JRE 17, or Azul Zulu JRE FX 17 although more recent versions, such as Java 21, shall also work fine. Most probably, GanttProject will not work with Java Runtimes from other vendors, because it needs platform-dependent JavaFX libraries.
 
-**Soft prerequisite**: it is nice if you can run `java` executable from console. On Windows console application is called _Command line prompt_, on MacOSX it is called _Terminal_. Linux guys hopefully know how to open console (okay, it is called _Terminal_ on GNOME desktops or _Konsole_ in KDE). Open console, type `java -version` and hit enter. If you see something like
+**Soft prerequisite**: it is nice if you can run `java` executable from the console. On Windows console application is called _Command line prompt_, on MacOSX it is called _Terminal_. Linux guys hopefully know how to open a console (okay, it is called _Terminal_ on GNOME desktops or _Konsole_ in KDE). Open a terminal window, type `java -version`, and hit `Enter`. If you see something like
 
 ```
 $ java -version
-openjdk version "11.0.10" 2021-01-19 LTS
-OpenJDK Runtime Environment (build 11.0.10+9-LTS)
-OpenJDK 64-Bit Server VM (build 11.0.10+9-LTS, mixed mode)
+openjdk version "17.0.8" 2023-07-18 LTS
+OpenJDK Runtime Environment (build 17.0.8+7-LTS)
+OpenJDK 64-Bit Server VM (build 17.0.8+7-LTS, mixed mode, sharing)
 ```
 
-then you're probably OK (it depends if JavaFX modules are available or not). If you see a message which says something similar to "java not found", bad luck. You may try reinstalling Java, but if for some reasons you can't or don't want to do it, please read the next section
+then you're probably OK (it depends if JavaFX modules are available or not). If you see a message which says something similar to "java not found", bad luck. You may try reinstalling Java, but if for some reason you can't or don't want to do it, please read the next section.
 
 ### Setting `JAVA_HOME` environment variable ###
 You need to do it if you're absolutely sure that JRE is installed, but you can't run `java` from console or if you want to use some other non-default JRE. The following text assumes that your system is Windows and GanttProject is installed in _C:\GanttProject_
