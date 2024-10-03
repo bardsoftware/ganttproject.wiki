@@ -1,6 +1,6 @@
 # Installing GanttProject from platform-independent ZIP archive #
 
-**TL;DR:** `unzip ganttproject-3.3.3300.zip && cd ganttproject-3.3.3300 && ./ganttproject`
+**TL;DR:** `unzip ganttproject-3.3.3312.zip && cd ganttproject-3.3.3312 && ./ganttproject`
 
 Normally you install GanttProject using platform-specific packages, such as an executable installer on Windows or deb package on Linux. However, sometimes you may want to use a platform-independent ZIP archive.
 
@@ -14,13 +14,13 @@ There are a few cases when you may want to install GanttProject from the ZIP arc
   * you want to modify GanttProject startup parameters, e.g. use some other JRE or give more memory to the Java VM
 
 ## How ##
-In the most simple case installing is very easy: unzip `ganttproject-3.3.3300.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on macOS and `ganttproject.sh` on Linux/UNIX systems. If your environment meets the prerequisites, it is very likely that you will see GanttProject starting and running.
+In the most simple case installing is very easy: unzip `ganttproject-3.3.3312.zip` file to any directory on your disk drive, and run a launcher script from the installation directory. The script you need to run is `ganttproject.bat` on Windows, `ganttproject.command` on macOS and `ganttproject.sh` on Linux/UNIX systems. If your environment meets the prerequisites, it is very likely that you will see GanttProject starting and running.
 
 ## What if it doesn't work ##
 ### Prerequisites ###
-**Hard prerequisite**: you need to have Java Runtime (aka JRE). We recommend using BellSoft Liberica Full JRE 17, or Azul Zulu JRE FX 17 although more recent versions, such as Java 21, shall also work fine. Most probably, GanttProject will not work with Java Runtimes from other vendors, because it needs platform-dependent JavaFX libraries.
+**Hard prerequisite**: you need to have Java Runtime (aka JRE). We recommend using [BellSoft Liberica Full JRE 17](https://download.bell-sw.com/java/17.0.12+10/bellsoft-jre17.0.12+10-linux-amd64-full.tar.gz), or Azul Zulu JRE FX 17 although more recent versions, such as Java 21, shall also work fine. Most probably, GanttProject will not work with Java Runtimes from other vendors, because it needs platform-dependent JavaFX libraries.
 
-**Soft prerequisite**: it is nice if you can run `java` executable from the console. On Windows console application is called _Command line prompt_, on MacOSX it is called _Terminal_. Linux guys hopefully know how to open a console (okay, it is called _Terminal_ on GNOME desktops or _Konsole_ in KDE). Open a terminal window, type `java -version`, and hit `Enter`. If you see something like
+**Soft prerequisite**: it is nice if you can run `java` executable from the console. On Windows console application is called _Command line prompt_, on MacOSX it is called _Terminal_. Linux guys hopefully know how to open a console (okay, it is called _Terminal_ on GNOME desktops or _Konsole_ in KDE). Open a terminal window, type `java -version`, and hit `Enter`. If you see something like this (the version number may be different)
 
 ```
 $ java -version
